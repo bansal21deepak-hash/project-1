@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Bansal - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #222;
+            line-height: 1.5;
+        }
+        header {
+            background-color: #1e2a47;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        header p {
+            margin: 5px 0 10px 0;
+            font-size: 14px;
+        }
+        nav a {
+            color: white;
+            margin: 0 8px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        section {
+            background-color: white;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+        h2 {
+            border-bottom: 2px solid #1e2a47;
+            padding-bottom: 5px;
+        }
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 12px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #1e2a47;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1e2a47;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Deepak Bansal</h1>
+        <p>B.Pharm Student | BCA Student | Web Developer Intern</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="image.png" alt="Profile photo of Deepak Bansal">
+            <p>Hi, I am Deepak Bansal from Mathura, Uttar Pradesh. I am studying B.Pharm, BCA and DNYS together, so I like to mix healthcare with technology.</p>
+            <p>I am currently learning web development as a Web Developer Intern at The Developers Arena. This portfolio is my first HTML project.</p>
+            <p>Apart from studies, I like playing cricket, playing guitar and helping people with their problems and documentation.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>B.Pharm</strong> - Sanskriti University (pursuing)</li>
+                <li><strong>BCA</strong> - Online degree programme (pursuing)</li>
+                <li><strong>DNYS</strong> - Akhil Bharatiya Prakritik Chikitsa Parishad (pursuing)</li>
+                <li><strong>Class XII</strong> - CBSE, 2025</li>
+                <li><strong>Class X</strong> - UP Board, 2023</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <h3>Programming and Web</h3>
+            <ul>
+                <li>HTML and CSS (learning)</li>
+                <li>JavaScript, C, C++, Java, SQL (basics)</li>
+                <li>Database Management Systems</li>
+            </ul>
+            <h3>Computer and Design</h3>
+            <ul>
+                <li>MS Office and Advance Excel</li>
+                <li>Tally ERP.9 and Tally Prime</li>
+                <li>CorelDraw, Photoshop, Illustrator</li>
+            </ul>
+            <h3>Healthcare</h3>
+            <ul>
+                <li>Pharmacovigilance and ICSR documentation</li>
+                <li>Clinical research basics</li>
+                <li>Medical writing basics</li>
+            </ul>
+            <h3>Other</h3>
+            <ul>
+                <li>Cyber security awareness</li>
+                <li>Legal research and drafting</li>
+                <li>Online form filling and government services</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Internships</h2>
+            <ul>
+                <li><strong>Web Developer Intern</strong> - The Developers Arena (Remote, from Dec 2026)</li>
+                <li><strong>Cyber Security Intern</strong> - Codec Technologies (Dec 2026 to Jan 2027)</li>
+                <li><strong>Pharmacovigilance Intern</strong> - VirtualWorks by Novirn (Sep to Oct 2026)</li>
+                <li><strong>Microbiology Intern</strong> - Internvision Technology Pvt. Ltd. (Sep to Oct 2026)</li>
+            </ul>
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>First Prize - World Pharmacist Day Quiz 2026 (PharmACE Edu)</li>
+                <li>Third Prize - 6th National Pharmacovigilance Week E-Quiz (SRM IST)</li>
+                <li>92.43 percentile in PharmaHackers 2.0 among 34,965 participants</li>
+                <li>98% merit score in National Talent Test (CliniWings)</li>
+            </ul>
+            <p>Find my other work on <a href="https://github.com/" target="_blank">GitHub</a> and <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: bansal2100@gmail.com</p>
+            <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Deepak Bansal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
